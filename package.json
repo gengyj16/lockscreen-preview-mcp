@@ -1,0 +1,32 @@
+{
+  "name": "lockscreen-preview-mcp",
+  "version": "0.1.0",
+  "description": "MCP server 封装「锁屏预览工具.app」的自动化能力(CDP驱动): 加载主题/切平台/分辨率/截图/抓报错/控制，内置 SEP-2640 Agent Skill。跨平台。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gengyj16/lockscreen-preview-mcp.git"
+  },
+  "type": "module",
+  "bin": {
+    "lockscreen-preview-mcp": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "smoke": "node src/smoke.mjs",
+    "smoke:tap": "node src/smoke.mjs --tap-hit=up:0",
+    "child:mcp": "node scripts/child-codex-mcp.mjs",
+    "smoke:weather": "node src/smoke.mjs --weather",
+    "smoke:weather:platforms": "node src/smoke.mjs --weather-platforms",
+    "smoke:calendar": "node src/smoke.mjs --calendar",
+    "smoke:inspect": "node src/smoke.mjs --inspect-panel",
+    "smoke:system-ops": "node src/smoke.mjs --system-ops"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  }
+}
