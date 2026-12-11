@@ -1,6 +1,6 @@
 # lockscreen-preview-mcp
 
-把「锁屏预览工具.app」的自动化能力封装成 **MCP server**，让 agent 直接以工具调用的方式
+把[「锁屏预览工具.app」](https://www.lockscreen-view.top/#/)的自动化能力封装成 **MCP server**，让 agent 直接以工具调用的方式
 加载主题 / 切平台 / 切分辨率 / 截图 / 抓报错 / 控制渲染。**跨平台**（CDP 层三端一致，仅
 启动/加载/退出做了 OS 适配）。骨架版，已封装 100% 实测验证的能力。
 
